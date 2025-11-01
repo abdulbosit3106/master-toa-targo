@@ -1,0 +1,42 @@
+.site-header {
+    padding: 25px 0; 
+}
+
+.header {
+    @include  Display($items:center, $justify:space-between, $gap:0px);
+}
+.header__logo-link {
+    display: inline-block;
+}
+.navbar {
+    @include  Display($items:center, $justify:start, $gap:30px);
+}
+.navbar__link {
+    @include TextStyle($FW:400, $FS:16px, $LH:146%, $LS:0, $CLR:$clr-white , $HCLR:$clr-btn);
+}
+.header__btn {
+    @include  BtnStyle($BC:$clr-btn, $P: 14px 27px, $BTN_CLR:$clr-white);
+}
+.header__menu-btn{
+    display: none;
+    background-color: transparent;
+    border: none;
+
+}
+
+
+@media(max-width:950px){
+    .site-header{
+        padding: 18px 0; 
+    }
+    .navbar,  .header__btn{
+        display: none;
+    }
+    .header__menu-btn{
+        display: block;
+    }
+    .header__logo-link > img{
+        width: 126px;
+        height: 35px;
+    }
+}

@@ -1,0 +1,118 @@
+  .hero-section{
+    padding: 0 50px ;
+  }
+
+  .hero-section >.swiper {
+    width: 100%;
+    height: 700px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+  }
+
+   .hero-section> .swiper >.swiper-wrapper >.swiper-slide {
+    height: 100%;
+    background-image: url("/images/hero-img1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left center;
+    padding-top: 163px;
+
+    &:nth-child(2){
+        background-image: url("/images/hero-img2.jpg");
+    }
+    &:nth-child(3){
+        background-image: url("/images/hero-img3.jpg");
+    }
+    &:nth-child(4){
+        background-image: url("/images/hero-img4.jpg");
+    }
+    
+  }
+
+.chine_wrapper{
+  height: 100%;
+  width: 463px;
+}
+
+.chine_wrapper__title{
+  @include TextStyle($FW:700, $FS:56px, $LH:120%, $LS:0, $CLR : $clr-white  , $HCLR: $clr-white)
+}
+
+.chine_wrapper__textbox{
+  width: 343px;
+}
+
+.chine_wrapper__text{
+  @include TextStyle($FW:400, $FS:20px, $LH:136%, $LS:0, $CLR : $clr-white  , $HCLR: $clr-white);
+  margin-bottom: 37px;
+
+}
+
+.chine_wrapper__btn{
+  width: 293px;
+  @include BtnStyle($BC:$clr-btn, $P:22px, $BTN_CLR:$clr-white);
+  @include Display($items:center, $justify:space-between, $gap:0)
+}
+
+.hero-section > .swiper > .swiper-button-next{
+  color: $clr-white;
+ position: absolute;
+ right: 148px;
+}
+
+.hero-section > .swiper > .swiper-button-prev{
+  color: $clr-white;
+ position: absolute;
+ left: 148px;
+}
+
+.swiper-pagination-bullet{
+  width: 8px;
+  height: 8px;
+  background-color: transparent;
+  border: 2px solid $clr-white;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: $clr-white;
+}
+
+
+@media(max-width:1616px){
+  .swiper-button-next, .swiper-button-prev{
+    display: none;
+  }
+}
+
+@media(max-width:1200px){
+  .hero-section{
+    padding: 0;
+  }
+  .hero-section > .swiper{
+    height: 649px;
+    border-radius: 0;
+  }
+}
+
+@media(max-width:950px){
+  .slide-content{
+    display: flex;
+    justify-content: center;
+  }
+
+  .chine_wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+  }
+  .chine_wrapper__textbox{
+    width: 100%;
+  }
+  .hero-section> .swiper >.swiper-wrapper >.swiper-slide{
+    background-position: center;
+  }
+}
+

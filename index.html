@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="/css/main.css">
+    <title>Master</title>
+
+</head>
+<body>
+    <header class="site-header" >
+        <div class="container header ">
+            <a class="header__logo-link" href="/">
+                <img src="/images/logo.svg" alt="logo" width="172" height="48">
+            </a>
+            <nav class="header__navbar navbar">
+                <a class="navbar__link" href="#">Цены и сроки</a>
+                <a class="navbar__link" href="#">Услуги</a>
+                <a class="navbar__link" href="#">О компании</a>
+                <a class="navbar__link" href="#">Контакты</a>
+                <a class="navbar__link" href="#">Оформить груз</a>
+            </nav>
+            <button class="header__btn">Оставить заявку</button>
+            <button class="header__menu-btn">
+                <img src="/images/menu.svg" alt="menu" width="40" height="40" >
+            </button>
+        </div>
+    </header>
+
+
+
+    <main class="site-main">
+        <section class=" hero-section">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="container">
+                        <div class="chine_wrapper">
+                            <h2 class="chine_wrapper__title">Прямое КАРГО из Китая</h2>
+                            <div class="chine_wrapper__textbox">
+                                <p class="chine_wrapper__text">Доставляем любые грузы из Китая по честной цене</p>
+                            </div>
+                            <button class="chine_wrapper__btn">
+                                Рассчитать стоимость
+                                <img src="/images/arre.svg" alt="icon" width="27">
+                            </button>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="container">
+                        <div class="chine_wrapper">
+                            <h2 class="chine_wrapper__title">Гарантируем сроки!</h2>
+                            <div class="chine_wrapper__textbox">
+                                <p class="chine_wrapper__text">доставка груза со скидкой до 90%</p>
+                            </div>
+                            <button class="chine_wrapper__btn">
+                                Рассчитать стоимость
+                                <img src="/images/arre.svg" alt="icon" width="27">
+                            </button>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="container">
+                        <div class="chine_wrapper">
+                            <h2 class="chine_wrapper__title">Выкуп товара с ТаоБао, 1688</h2>
+                            <div class="chine_wrapper__textbox">
+                                <p class="chine_wrapper__text">Выкуп и доставка товаров</p>
+                            </div>
+                            <button class="chine_wrapper__btn">
+                                Рассчитать стоимость
+                                <img src="/images/arre.svg" alt="icon" width="27">
+                            </button>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="container">
+                        <div class="chine_wrapper">
+                            <h2 class="chine_wrapper__title">Экспресс авто доставка</h2>
+                            <div class="chine_wrapper__textbox">
+                                <p class="chine_wrapper__text">Экспресс авто </p>
+                            </div>
+                            <button class="chine_wrapper__btn">
+                                Рассчитать стоимость
+                                <img src="/images/arre.svg" alt="icon" width="27">
+                            </button>
+                        </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="container">
+                        <div class="chine_wrapper">
+                            <h2 class="chine_wrapper__title">Прямое КАРГО из Китая</h2>
+                            <div class="chine_wrapper__textbox">
+                                <p class="chine_wrapper__text">Доставляем любые грузы из Китая по честной цене</p>
+                            </div>
+                            <button class="chine_wrapper__btn">
+                                Рассчитать стоимость
+                                <img src="/images/arre.svg" alt="icon" width="27">
+                            </button>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+              </div>
+        </section>
+    </main>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+          navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+          },
+          pagination: {
+            el: ".swiper-pagination",
+          },
+        });
+    </script>
+
+</body>
+</html>
